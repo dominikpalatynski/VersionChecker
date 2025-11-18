@@ -1,0 +1,9 @@
+repos:
+  - name: keda
+    owner: kedacore
+    currentVersion: v2.12.0
+    changelogFile: specs/keda.md
+  - name: aws-for-fluent-bit
+    owner: aws
+    currentVersion: v2.33.0
+    changelogFile: specs/aws-for-fluent-bit.md
